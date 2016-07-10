@@ -1,4 +1,4 @@
-This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena game-mode.
+This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena game-mode for Blockland.
 
 # Change Log
 * Removed "sun exploded" modifier.
