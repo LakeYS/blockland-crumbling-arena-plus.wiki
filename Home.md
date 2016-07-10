@@ -30,3 +30,6 @@ Credit to KnockedOnWood (168791) for helping with achievement ideas.
 * **Astronaut** - Win a space round
 * **Pacifist** - Win a round of swords without killing any players
 * **FIRE IN THE HOLE!** - Die from an explosive brick
+* **Tunneler** - Burrow under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
+* **Totally Unfair!** - Tie with another player
+* **
