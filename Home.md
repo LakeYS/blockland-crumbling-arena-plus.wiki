@@ -1,6 +1,6 @@
 This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena game-mode.
 
-Here are the changes made so far:
+# Change Log
 * Removed "sun exploded" modifier.
 * Updated the HUD. It is now on by default with a new font.
 * Improved the remaining bricks display on the HUD. Bricks are now immediately removed from the count when stepped on.
