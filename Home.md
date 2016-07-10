@@ -28,7 +28,7 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Snail** - Win a slowpoke round (with at least four players)
 * **Horse** - Win a horse round (with at least four players)
 * **Astronaut** - Win a space round (with at least four players)
-* **Pacifist** - Win a round of swords without killing any players (with at least four players)
+* **Pacifist** - Win a round of swords without killing anyone (with at least four players)
 * **Nerf This!** - Die from an explosive brick
 * **Tunneler** - Burrow under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * **Totally Unfair!** - Tie with another player
