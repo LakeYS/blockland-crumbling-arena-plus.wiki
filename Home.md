@@ -32,4 +32,4 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Nerf This!** - Die from an explosive brick
 * **Tunneler** - Burrow under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * **Totally Unfair!** - Tie with another player
-* **Determined** - Survive with only 10 bricks left in the arena.
+* **Determined** - Survive with only 10% of bricks remaining. (with at least two players) *(Percentage subject to change)*
