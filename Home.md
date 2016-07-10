@@ -18,18 +18,17 @@ This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena ga
 Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) for helping with achievement ideas.
 * **Winner!** - Win your first round *(Does not unlock if other players are flagged as "idle" by the game-mode)*
-* **Vanilla** - Win a standard round
-* **Sweeping the Floor** - Win a push broom round
-* **Giant** - Win a giants round
-* **Ant** - Win a tiny round
-* **Askew** - Win an unstable round
-* **Sword Fighter** - Win a swords round
-* **Hedgehog** - Win a speed round
-* **Snail** - Win a slowpoke round
-* **Horse** - Win a horse round
-* **Astronaut** - Win a space round
-* **Pacifist** - Win a round of swords without killing any players
+* **Vanilla** - Win a standard round (with at least four players)
+* **Sweeping the Floor** - Win a push broom round (with at least four players)
+* **Giant** - Win a giants round (with at least four players)
+* **Ant** - Win a tiny round (with at least four players)
+* **Askew** - Win an unstable round (with at least four players)
+* **Sword Fighter** - Win a swords round (with at least four players)
+* **Hedgehog** - Win a speed round (with at least four players)
+* **Snail** - Win a slowpoke round (with at least four players)
+* **Horse** - Win a horse round (with at least four players)
+* **Astronaut** - Win a space round (with at least four players)
+* **Pacifist** - Win a round of swords without killing any players (with at least four players)
 * **FIRE IN THE HOLE!** - Die from an explosive brick
 * **Tunneler** - Burrow under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * **Totally Unfair!** - Tie with another player
-* **
