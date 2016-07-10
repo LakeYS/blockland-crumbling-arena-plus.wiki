@@ -22,9 +22,10 @@ Credit to KnockedOnWood (168791) for helping with achievement ideas.
 * **Giant** - Win a giants round
 * **Ant** - Win a tiny round
 * **Askew** - Win an unstable round
+* **Sword Fighter** - Win a swords round
 * **Hedgehog** - Win a speed round
 * **Snail** - Win a slowpoke round
-* **Sword Fighter** - Win a swords round
+* **Horse** - Win a horse round
+* **Astronaut** - Win a space round
 * **Pacifist** - Win a round of swords without killing any players
 * **FIRE IN THE HOLE!** - Die from an explosive brick
-* 
