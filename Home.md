@@ -19,15 +19,15 @@ Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
 * _(Implemented)_ **Winner!** - Win your first round *(Does not unlock if other players are flagged as "idle" by the game-mode)*
 * **Vanilla** - Win a standard round (with at least four players)
-* **Sweeping the Floor** - Win a push broom round (with at least four players)
-* **Giant** - Win a giants round (with at least four players)
-* **Ant** - Win a tiny round (with at least four players)
-* **Askew** - Win an unstable round (with at least four players)
-* **Sword Fighter** - Win a swords round (with at least four players)
-* **Hedgehog** - Win a speed round (with at least four players)
-* **Snail** - Win a slowpoke round (with at least four players)
-* **Horse** - Win a horse round (with at least four players)
-* **Astronaut** - Win a space round (with at least four players)
+* _(Implemented)_ **Sweeping the Floor** - Win a push broom round (with at least four players)
+* _(Implemented)_ **Giant** - Win a giants round (with at least four players)
+* _(Implemented)_ **Ant** - Win a tiny round (with at least four players)
+* _(Implemented)_ **Askew** - Win an unstable round (with at least four players)
+* _(Implemented)_ **Sword Fighter** - Win a swords round (with at least four players)
+* _(Implemented)_ **Hedgehog** - Win a speed round (with at least four players)
+* _(Implemented)_ **Snail** - Win a slowpoke round (with at least four players)
+* _(Implemented)_ **Horse** - Win a horse round (with at least four players)
+* _(Implemented)_ **Astronaut** - Win a space round (with at least four players)
 * **Pacifist** - Win a round of swords without killing anyone (with at least four players)
 * **Nerf This!** - Die from an explosive brick
 * **Tunneler** - Burrow under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
