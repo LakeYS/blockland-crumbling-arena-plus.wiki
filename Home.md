@@ -18,6 +18,7 @@ This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena ga
 Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) for helping with achievement ideas.
 * **Winner!** - Win your first round *(Does not unlock if other players are flagged as "idle" by the game-mode)*
+* **Vanilla** - Win a standard round
 * **Sweeping the Floor** - Win a push broom round
 * **Giant** - Win a giants round
 * **Ant** - Win a tiny round
