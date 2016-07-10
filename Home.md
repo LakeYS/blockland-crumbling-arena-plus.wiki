@@ -13,3 +13,10 @@ This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena ga
 * Added low gravity modifier
 * Improved the fake kill effect; Bricks now stay visible for about three seconds after being destroyed. Destroyed bricks turn transparent to avoid obstructing player view.
 * You can now view how many bricks you've destroyed in your stats.
+
+# Achievements
+Achievement ideas for the possible implementation of an achievement system.
+* **Winner!** - Win your first round *(Does not unlock if other players are flagged as "idle" by the game-mode)*
+* **Pacifist** - Win a round of swords without killing any players
+* **Sword Fighter** - Win a swords round
+* **FIRE IN THE HOLE!** - Get 
