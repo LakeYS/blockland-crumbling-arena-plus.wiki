@@ -18,7 +18,7 @@ This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena ga
 # Achievements
 Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
-* _(Implemented)_ **Vanilla** - Win a standard round (with at least four players)
+* _(Implemented)_ **Winner!** - Win your first round (with at least three players)
 * _(Implemented)_ **Sweeping the Floor** - Win a push broom round (with at least four players)
 * _(Implemented)_ **Giant** - Win a giants round (with at least four players)
 * _(Implemented)_ **Ant** - Win a tiny round (with at least four players)
@@ -33,4 +33,4 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Worm** - Burrow under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * **Totally Unfair!** - Tie with another player
 * **Determined** - Survive with only 10% of bricks remaining. (with at least two players) *(Percentage subject to change)*
-* _(Implemented)_ **Cautious** - Win a game by only touching bricks on the top layer. (with at least two players)
+* _(Implemented)_ **Cautious** - Win a game by only touching bricks on the top layer. (with at least three players)
