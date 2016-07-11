@@ -18,17 +18,17 @@ This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena ga
 # Achievements
 Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
-* _(Implemented)_ **Vanilla** - Win a standard round (with at least three players)
-* _(Implemented)_ **Sweeping the Floor** - Win a push broom round (with at least three players)
-* _(Implemented)_ **Giant** - Win a giants round (with at least three players)
-* _(Implemented)_ **Ant** - Win a tiny round (with at least three players)
-* _(Implemented)_ **Askew** - Win an unstable round (with at least three players)
-* _(Implemented)_ **Sword Fighter** - Win a swords round (with at least three players)
-* _(Implemented)_ **Hedgehog** - Win a speed round (with at least three players)
-* _(Implemented)_ **Snail** - Win a slowpoke round (with at least three players)
-* _(Implemented)_ **Horse** - Win a horse round (with at least three players)
-* _(Implemented)_ **Astronaut** - Win a space round (with at least three players)
-* **Pacifist** - Win a round of swords without killing anyone (with at least three players)
+* _(Implemented)_ **Vanilla** - Win a standard round (with at least four players)
+* _(Implemented)_ **Sweeping the Floor** - Win a push broom round (with at least four players)
+* _(Implemented)_ **Giant** - Win a giants round (with at least four players)
+* _(Implemented)_ **Ant** - Win a tiny round (with at least four players)
+* _(Implemented)_ **Askew** - Win an unstable round (with at least four players)
+* _(Implemented)_ **Sword Fighter** - Win a swords round (with at least four players)
+* _(Implemented)_ **Hedgehog** - Win a speed round (with at least four players)
+* _(Implemented)_ **Snail** - Win a slowpoke round (with at least four players)
+* _(Implemented)_ **Horse** - Win a horse round (with at least four players)
+* _(Implemented)_ **Astronaut** - Win a space round (with at least four players)
+* **Pacifist** - Win a round of swords without killing anyone (with at least four players)
 * **Nerf This!** - Die from an explosive brick
 * **Worm** - Burrow under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * **Totally Unfair!** - Tie with another player
