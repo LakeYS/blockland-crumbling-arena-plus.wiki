@@ -34,3 +34,5 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Totally Unfair!** - Tie with another player
 * **Determined** - Survive with only 10% of bricks remaining. (with at least two active players) *(Percentage subject to change)*
 * _(Implemented)_ **Cautious** - Win a game by only touching bricks on the top layer. (with at least four active players)
+**Mario** - Jump on someone's head
+**Super Mario** - Jump on two heads in a row
