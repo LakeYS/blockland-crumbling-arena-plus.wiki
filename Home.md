@@ -31,7 +31,7 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Horse** - Win a horse round (with at least four active players)
 * **Astronaut** - Win a space round (with at least four active players)
 * _(Not implemented)_ **Pacifist** - Win a round of swords without killing anyone (with at least four active players)
-* _(Implemented)_ **Nerf This!** - Die from an explosive brick
+* **Nerf This!** - Die from an explosive brick
 * _(Not implemented)_ **Worm** - Tunnel under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * _(Not implemented)_ **Totally Unfair!** - Tie with another player
 * _(Not implemented)_ **Determined** - Survive with only 10% of bricks remaining. (with at least two active players) *(Percentage subject to change)*
