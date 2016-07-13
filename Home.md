@@ -1,5 +1,7 @@
 This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena game-mode for Blockland.
 
+This version of the game-mode was modified from the one available here: https://forum.blockland.us/index.php?topic=237666.0
+
 # Change Log
 * Removed "sun exploded" modifier
 * Updated the HUD. It is now on by default with a new font
@@ -18,21 +20,21 @@ This game-mode adds numerous enhancements to TheBlackParrot's Crumbling Arena ga
 # Achievements
 Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
-* _(Implemented)_ **Winner!** - Win your first round (with at least three active players)
-* _(Implemented)_ **Sweeping the Floor** - Win a push broom round (with at least four active players)
-* _(Implemented)_ **Giant** - Win a giants round (with at least four active players)
-* _(Implemented)_ **Ant** - Win a tiny round (with at least four active players)
-* _(Implemented)_ **Askew** - Win an unstable round (with at least four active players)
-* _(Implemented)_ **Sword Fighter** - Win a swords round (with at least four active players)
-* _(Implemented)_ **Hedgehog** - Win a speed round (with at least four active players)
-* _(Implemented)_ **Snail** - Win a slowpoke round (with at least four active players)
-* _(Implemented)_ **Horse** - Win a horse round (with at least four active players)
-* _(Implemented)_ **Astronaut** - Win a space round (with at least four active players)
-* **Pacifist** - Win a round of swords without killing anyone (with at least four active players)
+* **Winner!** - Win your first round (with at least three active players)
+* **Sweeping the Floor** - Win a push broom round (with at least four active players)
+* **Giant** - Win a giants round (with at least four active players)
+* **Ant** - Win a tiny round (with at least four active players)
+* **Askew** - Win an unstable round (with at least four active players)
+* **Sword Fighter** - Win a swords round (with at least four active players)
+* **Hedgehog** - Win a speed round (with at least four active players)
+* **Snail** - Win a slowpoke round (with at least four active players)
+* **Horse** - Win a horse round (with at least four active players)
+* **Astronaut** - Win a space round (with at least four active players)
+* _(Not implemented)_ **Pacifist** - Win a round of swords without killing anyone (with at least four active players)
 * _(Implemented)_ **Nerf This!** - Die from an explosive brick
-* **Worm** - Tunnel under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
-* **Totally Unfair!** - Tie with another player
-* **Determined** - Survive with only 10% of bricks remaining. (with at least two active players) *(Percentage subject to change)*
-* _(Implemented)_ **Cautious** - Win a normal round by only touching bricks on the top layer. (with at least four active players)
-**Mario** - Jump on someone's head
-**Super Mario** - Jump on two heads in a row
+* _(Not implemented)_ **Worm** - Tunnel under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
+* _(Not implemented)_ **Totally Unfair!** - Tie with another player
+* _(Not implemented)_ **Determined** - Survive with only 10% of bricks remaining. (with at least two active players) *(Percentage subject to change)*
+* **Cautious** - Win a normal round by only touching bricks on the top layer. (with at least four active players)
+* _(Not implemented)_ **Mario** - Jump on someone's head
+* _(Not implemented)_ **Super Mario** - Jump on two heads in a row
