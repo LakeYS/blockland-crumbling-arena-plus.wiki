@@ -14,7 +14,6 @@ This version of the game-mode was modified from the one available here: https://
 * The game-mode now records how many bricks you destroy. You can view this with the /stats command.
 * Added low gravity modifier
 * Improved the fake kill effect; Bricks now stay visible for about three seconds after being destroyed. Destroyed bricks turn transparent to avoid obstructing player view
-* You can now view how many bricks you've destroyed in your stats
 * Added an achievement system
 
 # Achievements
