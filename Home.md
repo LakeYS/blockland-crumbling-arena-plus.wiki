@@ -20,7 +20,7 @@ This version of the game-mode was modified from the one available here: https://
 # Achievements
 Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
-* **Winner!** - Win your first round (with at least three active players)
+* **Winner!** - Win a game against four players or more
 * **Sweeping the Floor** - Win a push broom round (with at least four active players)
 * **Giant** - Win a giants round (with at least four active players)
 * **Ant** - Win a tiny round (with at least four active players)
