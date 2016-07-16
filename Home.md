@@ -15,6 +15,7 @@ This version of the game-mode was modified from the one available here: https://
 * Added low gravity modifier
 * Improved the fake kill effect; Bricks now stay visible for about three seconds after being destroyed. Destroyed bricks turn transparent to avoid obstructing player view
 * Added an achievement system
+* Added an RTB pref to toggle music
 
 # Achievements
 Achievement ideas for the possible implementation of an achievement system.
