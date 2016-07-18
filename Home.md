@@ -18,18 +18,8 @@ This version of the game-mode was modified from the one available here: https://
 * Added an RTB pref to toggle music
 
 # Achievements
-Achievement ideas for the possible implementation of an achievement system.
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
 * **Winner!** - Win a game against four players or more
-* **Sweeping the Floor** - Win a push broom round (with at least four active players)
-* **Giant** - Win a giants round (with at least four active players)
-* **Ant** - Win a tiny round (with at least four active players)
-* **Askew** - Win an unstable round (with at least four active players)
-* **Sword Fighter** - Win a swords round (with at least four active players)
-* **Hedgehog** - Win a speed round (with at least four active players)
-* **Snail** - Win a slowpoke round (with at least four active players)
-* **Horse** - Win a horse round (with at least four active players)
-* **Astronaut** - Win a space round (with at least four active players)
 * _(Not implemented)_ **Pacifist** - Win a round of swords without killing anyone (with at least four active players)
 * **Nerf This!** - Die from an explosive brick
 * _(Not implemented)_ **Worm** - Tunnel under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
@@ -39,6 +29,18 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Mario** - Jump on someone's head
 * _(Not implemented)_ **Super Mario** - Jump on two heads in a row
 * **Peace Treaty** - Drop your weapon in a sword or broom round
+
+## Mode Achievements
+These may be removed from the game-mode soon.
+* **Broom Fighter** - Win a push broom round (with at least four active players)
+* **Giant** - Win a giants round (with at least four active players)
+* **Ant** - Win a tiny round (with at least four active players)
+* **Askew** - Win an unstable round (with at least four active players)
+* **Sword Fighter** - Win a swords round (with at least four active players)
+* **Hedgehog** - Win a speed round (with at least four active players)
+* **Snail** - Win a slowpoke round (with at least four active players)
+* **Horse** - Win a horse round (with at least four active players)
+* **Astronaut** - Win a space round (with at least four active players)
 
 # Optional Stuff
 
