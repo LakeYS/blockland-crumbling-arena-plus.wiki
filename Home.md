@@ -39,3 +39,11 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Mario** - Jump on someone's head
 * _(Not implemented)_ **Super Mario** - Jump on two heads in a row
 * **Peace Treaty** - Drop your weapon in a sword or broom round
+
+# Optional Stuff
+
+## Music
+You can turn on music by typing _/toggleMusic_. With music on, a random song will play each round. You can configure your music by changing the list in the Custom game-mode. 
+
+## Hats
+If Server_HatMod is in your add-ons folder, the game-mode will automatically enable it along with all of your hats!
