@@ -29,6 +29,7 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Mario** - Jump on someone's head
 * _(Not implemented)_ **Super Mario** - Jump on two heads in a row
 * **Peace Treaty** - Drop your weapon in a sword or broom round
+* **WEEEEEEEEE!** - Survive an explosive brick
 
 ## Mode Achievements
 These may be removed from the game-mode soon.
