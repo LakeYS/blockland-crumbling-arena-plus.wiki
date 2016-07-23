@@ -46,7 +46,7 @@ These may be removed from the game-mode soon.
 # Optional Stuff
 
 ## Music
-You can turn on music by typing _/toggleMusic_. With music on, a random song will play each round. You can configure your music by changing the list in the Custom game-mode. 
+A random song from your music list is chosen for each round. You can configure your music by editing the list in the Custom game-mode. You can turn music off by typing */toggleMusic* or with the RTB pref.
 
 ## Hats
-If Server_HatMod is in your add-ons folder, the game-mode will automatically enable it along with all of your hats.
+If Server_HatMod is in your add-ons folder, the game-mode will automatically enable it along with all of your hats!
