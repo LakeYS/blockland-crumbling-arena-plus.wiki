@@ -28,8 +28,8 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * **Cautious** - Win a normal round by only touching bricks on the top layer. (with at least four active players)
 * **Mario** - Jump on someone's head
 * _(Not implemented)_ **Super Mario** - Jump on two heads in a row
-* **Peace Treaty** - Drop your weapon in a sword or broom round
-* **WEEEEEEEEE!** - Survive an explosive brick
+* _(Not implemented)_ **Peace Treaty** - Drop your weapon in a sword or broom round
+* _(Not implemented)_ **WEEEEEEEEE!** - Survive an explosive brick
 
 ## Mode Achievements
 These may be removed from the game-mode soon.
