@@ -29,18 +29,6 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * _(Not implemented)_ **Peace Treaty** - Drop your weapon in a sword or broom round
 * _(Not implemented)_ **WEEEEEEEEE!** - Survive an explosive brick
 
-## Mode Achievements
-These may be removed from the game-mode soon.
-* **Broom Fighter** - Win a push broom round (with at least four active players)
-* **Giant** - Win a giants round (with at least four active players)
-* **Ant** - Win a tiny round (with at least four active players)
-* **Askew** - Win an unstable round (with at least four active players)
-* **Sword Fighter** - Win a swords round (with at least four active players)
-* **Hedgehog** - Win a speed round (with at least four active players)
-* **Snail** - Win a slowpoke round (with at least four active players)
-* **Horse** - Win a horse round (with at least four active players)
-* **Astronaut** - Win a space round (with at least four active players)
-
 # Optional Stuff
 
 ## Music
