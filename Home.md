@@ -19,15 +19,13 @@ This version of the game-mode was modified from the one available here: https://
 
 # Achievements
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
-* **Winner!** - Win a game against four players or more
-* _(Not implemented)_ **Pacifist** - Win a round of swords without killing anyone (with at least four active players)
 * **Nerf This!** - Die from an explosive brick
+* **Mario** - Jump on someone's head
+* **Super Mario** - Jump on two heads in a row
+* _(Not implemented)_ **Pacifist** - Win a round of swords without killing anyone (with at least four active players)
 * _(Not implemented)_ **Worm** - Tunnel under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * _(Not implemented)_ **Totally Unfair!** - Tie with another player
 * _(Not implemented)_ **Determined** - Survive with only 10% of bricks remaining. (with at least two active players) *(Percentage subject to change)*
-* **Cautious** - Win a normal round by only touching bricks on the top layer. (with at least four active players)
-* **Mario** - Jump on someone's head
-* _(Not implemented)_ **Super Mario** - Jump on two heads in a row
 * _(Not implemented)_ **Peace Treaty** - Drop your weapon in a sword or broom round
 * _(Not implemented)_ **WEEEEEEEEE!** - Survive an explosive brick
 
