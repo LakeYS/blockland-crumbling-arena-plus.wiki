@@ -27,7 +27,7 @@ Credit to KnockedOnWood (168791) and other various players for helping with achi
 * _(Not implemented)_ **Worm** - Tunnel under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * _(Not implemented)_ **Totally Unfair!** - Tie with another player
 * _(Not implemented)_ **Determined** - Survive with only 10% of bricks remaining. (with at least two active players) *(Percentage subject to change)*
-* _(Not implemented)_ **Peace Treaty** - Drop your weapon in a sword or broom round
+* _(Not implemented)_ **Peace Treaty** - Drop your weapon off the arena in a sword or broom round.
 * _(Not implemented)_ **WEEEEEEEEE!** - Survive an explosive brick
 
 # Optional Stuff
