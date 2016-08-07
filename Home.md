@@ -21,13 +21,14 @@ This version of the game-mode was modified from the one available here: https://
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
 * **Nerf This!** - Die from an explosive brick
 * **Mario** - Jump on someone's head
-* **Super Mario** - Jump on two heads in a row
-* **Pacifist** - Win sword fight round against **3** or more players without killing anyone.
+* **Mario II** - Jump on two heads in a row
+* **Peace Treaty** - Drop your weapon off the arena in a sword or broom round.
+* _(Not implemented)_ **Pacifist** - Win sword fight round against **3** or more players without killing anyone.
 * _(Not implemented)_ **Aggressive** - Kill three or more opponents in a sword fight round.
 * _(Not implemented)_ **Worm** - Tunnel under the arena and dig your way back to the surface! *(This won't be easy to implement.)*
 * _(Not implemented)_ **Totally Unfair!** - Tie with another player
 * _(Not implemented)_ **Determined** - Survive with only 10% of bricks remaining. (with at least two active players) *(Percentage subject to change)*
-* _(Not implemented)_ **Peace Treaty** - Drop your weapon off the arena in a sword or broom round.
+
 * _(Not implemented)_ **WEEEEEEEEE!** - Survive an explosive brick
 
 # Optional Stuff
