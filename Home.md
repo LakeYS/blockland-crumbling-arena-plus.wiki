@@ -16,6 +16,7 @@ This version of the game-mode was modified from the one available here: https://
 * Improved the fake kill effect; Bricks now stay visible for about three seconds after being destroyed. Destroyed bricks turn transparent to avoid obstructing player view
 * Added an achievement system
 * Added an RTB pref to toggle music
+* The game no-longer resets and builds new arenas every five minutes while the server is empty.
 
 # Achievements
 Credit to KnockedOnWood (168791) and other various players for helping with achievement ideas.
